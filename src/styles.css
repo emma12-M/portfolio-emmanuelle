@@ -99,13 +99,15 @@ h2 { font-size: clamp(1.7rem, 3vw, 2.2rem); letter-spacing: -0.01em; margin: 0 0
 .langs { margin-top: 2rem; color: var(--ink-soft); }
 
 /* Parcours (vraie chronologie) */
-.timeline { list-style: none; margin: 0 0 2.5rem; padding: 0 0 0 1.5rem; border-left: 2px solid var(--ink); }
+.pgroup { margin-bottom: 2.5rem; }
+.pgroup-t { font-size: 1.25rem; margin: 0 0 1.25rem; }
+.timeline { list-style: none; margin: 0 0 1.5rem; padding: 0 0 0 1.5rem; border-left: 2px solid var(--ink); }
 .timeline li { position: relative; display: grid; grid-template-columns: 9rem 1fr; gap: 1rem; padding: 0 0 1.75rem; }
 .timeline li::before { content: ""; position: absolute; left: calc(-1.5rem - 6px); top: .55rem; width: 10px; height: 10px; border-radius: 50%; background: var(--paper); border: 2px solid var(--plum); }
 .when { font-weight: 700; color: var(--plum); }
 .what { margin: 0; font-weight: 600; font-family: var(--display); }
 .note { margin: .15rem 0 0; color: var(--ink-soft); max-width: 36rem; font-size: 1.02rem; line-height: 1.5; }
-.certs-t { font-size: 1.1rem; margin: 0 0 .5rem; }
+.certs-t { font-size: 1.05rem; margin: 0 0 .5rem; font-family: var(--display); }
 .certs { margin: 0; padding-left: 1.2rem; }
 
 .contact { padding-bottom: 3rem; }
