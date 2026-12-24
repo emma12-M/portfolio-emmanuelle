@@ -171,14 +171,20 @@ export const content = {
         "SecNumAcadémie, MOOC de l’ANSSI",
         "Cisco CCNA : préparation en cours",
       ],
-      steps: [
-        { when: "2023 à 2025", what: "Classes préparatoires (PREPAVOGT)", note: "Mathématiques, rigueur de travail, et le handball en équipe." },
-        { when: "2024", what: "Stage front office et support IT, Afriland First Bank", note: "Environ 200 clients par jour, création et gestion d’environ 50 comptes, aide à l’adoption de l’application mobile, support IT niveau 1 et 2." },
-        { when: "Depuis 2025", what: "Cycle ingénieur à 3IL, majeure Cybersécurité", note: "Présidente et coach du club de danse VIBE’S 3IL." },
-        { when: "2026", what: "Hôtellerie, Domaine La Klauss", note: "Protocoles qualité exigeants, en équipe, avec des délais serrés." },
-        { when: "Semestre 8", what: "Authentification et cryptographie appliquée", note: "Le module qui précède mon stage." },
-        { when: "Avril 2027", what: "Stage de 5 mois", note: "C’est ce que je cherche en ce moment." },
-        { when: "Rentrée 2027", what: "Alternance en dernière année", note: "Contrat de professionnalisation, 6 semaines à l’école, 6 semaines en entreprise." },
+      groups: [
+        { title: "Formation", key: "f", steps: [
+          { when: "2023 à 2025", what: "Classes préparatoires, PREPAVOGT", note: "Mathématiques et rigueur de travail. Membre de l’équipe de handball de la filière ingénieur." },
+          { when: "Depuis 2025", what: "Cycle ingénieur à 3IL, majeure Cybersécurité", note: "2e année, BAC+4. Au semestre 8 : Authentification et cryptographie appliquée." },
+        ] },
+        { title: "Expériences", key: "e", steps: [
+          { when: "2024", what: "Stage front office et support IT, Afriland First Bank", note: "Environ 200 clients par jour, création et gestion d’environ 50 comptes, aide à l’adoption de l’application mobile, support IT niveau 1 et 2." },
+          { when: "Depuis 2025", what: "Présidente et coach, club de danse VIBE’S 3IL", note: "Organisation du club, coordination des répétitions, coaching des membres." },
+          { when: "2026", what: "Hôtellerie, Domaine La Klauss", note: "Protocoles qualité exigeants, en équipe, avec des délais serrés." },
+        ] },
+        { title: "Et ensuite", key: "n", steps: [
+          { when: "Avril 2027", what: "Stage de 5 mois", note: "C’est ce que je cherche en ce moment." },
+          { when: "Rentrée 2027", what: "Alternance en dernière année", note: "Contrat de professionnalisation, 6 semaines à l’école, 6 semaines en entreprise." },
+        ] },
       ],
     },
     contact: {
@@ -351,14 +357,20 @@ export const content = {
         "SecNumAcadémie, ANSSI MOOC",
         "Cisco CCNA: preparation in progress",
       ],
-      steps: [
-        { when: "2023 to 2025", what: "Preparatory classes (PREPAVOGT)", note: "Mathematics, discipline in how I work, and team handball." },
-        { when: "2024", what: "Front office and IT support internship, Afriland First Bank", note: "About 200 customers a day, creating and managing about 50 accounts, helping customers adopt the mobile app, IT support level 1 and 2." },
-        { when: "Since 2025", what: "Engineering degree at 3IL, Cybersecurity major", note: "President and coach of the VIBE’S 3IL dance club." },
-        { when: "2026", what: "Hospitality, Domaine La Klauss", note: "Demanding quality protocols, in a team, under tight deadlines." },
-        { when: "Semester 8", what: "Authentication and applied cryptography", note: "The module right before my internship." },
-        { when: "April 2027", what: "5-month internship", note: "This is what I am looking for right now." },
-        { when: "September 2027", what: "Work-study for my final year", note: "Professionalisation contract, 6 weeks at school, 6 weeks at the company." },
+      groups: [
+        { title: "Education", key: "f", steps: [
+          { when: "2023 to 2025", what: "Preparatory classes, PREPAVOGT", note: "Mathematics and discipline in how I work. Member of the engineering track’s handball team." },
+          { when: "Since 2025", what: "Engineering degree at 3IL, Cybersecurity major", note: "2nd year, BAC+4. In semester 8: Authentication and applied cryptography." },
+        ] },
+        { title: "Experience", key: "e", steps: [
+          { when: "2024", what: "Front office and IT support internship, Afriland First Bank", note: "About 200 customers a day, creating and managing about 50 accounts, helping customers adopt the mobile app, IT support level 1 and 2." },
+          { when: "Since 2025", what: "President and coach, VIBE’S 3IL dance club", note: "Running the club, coordinating rehearsals, coaching members." },
+          { when: "2026", what: "Hospitality, Domaine La Klauss", note: "Demanding quality protocols, in a team, under tight deadlines." },
+        ] },
+        { title: "Next", key: "n", steps: [
+          { when: "April 2027", what: "5-month internship", note: "This is what I am looking for right now." },
+          { when: "September 2027", what: "Work-study for my final year", note: "Professionalisation contract, 6 weeks at school, 6 weeks at the company." },
+        ] },
       ],
     },
     contact: {

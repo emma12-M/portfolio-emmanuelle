@@ -174,19 +174,28 @@ function App() {
 
           <section id="path" className="block">
             <h2>{c.path.title}</h2>
-            <ol className="timeline">
-              {c.path.steps.map((s) => (
-                <li key={s.when + s.what}>
-                  <span className="when">{s.when}</span>
-                  <div>
-                    <p className="what">{s.what}</p>
-                    <p className="note">{s.note}</p>
-                  </div>
-                </li>
-              ))}
-            </ol>
-            <h3 className="certs-t">{c.path.certTitle}</h3>
-            <ul className="certs">{c.path.certs.map((x) => <li key={x}>{x}</li>)}</ul>
+            {c.path.groups.map((g) => (
+              <div className="pgroup" key={g.key}>
+                <h3 className="pgroup-t">{g.title}</h3>
+                <ol className="timeline">
+                  {g.steps.map((s) => (
+                    <li key={s.when + s.what}>
+                      <span className="when">{s.when}</span>
+                      <div>
+                        <p className="what">{s.what}</p>
+                        <p className="note">{s.note}</p>
+                      </div>
+                    </li>
+                  ))}
+                </ol>
+                {g.key === "f" && (
+                  <>
+                    <h4 className="certs-t">{c.path.certTitle}</h4>
+                    <ul className="certs">{c.path.certs.map((x) => <li key={x}>{x}</li>)}</ul>
+                  </>
+                )}
+              </div>
+            ))}
           </section>
 
           <section id="contact" className="block contact">
